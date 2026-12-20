@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "image": {
-    "url": "https://jaredforrest.github.io/desk-toys/tiny-foundry/firmware-4-d8b59ed9.bin",
-    "size": 1450592,
-    "sha256": "d8b59ed9bac3e60b69f42271069cc426bd1965698715a197713c6d0b971b1e7d"
+    "url": "https://jaredforrest.github.io/desk-toys/tiny-foundry/firmware-5-3243c194.bin",
+    "size": 1452016,
+    "sha256": "3243c1943f77a23362e2c407445bdc27a91d6dfc5751d319b08f138a34ff66c0"
   }
 }

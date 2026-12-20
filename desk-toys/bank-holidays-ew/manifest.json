@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "image": {
-    "url": "https://jaredforrest.github.io/desk-toys/bank-holidays-ew/firmware-4-75652030.bin",
-    "size": 1598576,
-    "sha256": "75652030014cf797ad545bdc86507b39f8cf4aea0b298cdfcc06b346f4d2a1c5"
+    "url": "https://jaredforrest.github.io/desk-toys/bank-holidays-ew/firmware-5-94337087.bin",
+    "size": 1602320,
+    "sha256": "94337087a6a59a8aab1bd8f40e64c2bca5c877c226ef5d1e7d58e2821b4ab47e"
   }
 }

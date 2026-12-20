@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": 4,
+  "version": 5,
   "image": {
-    "url": "https://jaredforrest.github.io/desk-toys/wapping-trains/firmware-4-be6888e6.bin",
-    "size": 1574416,
-    "sha256": "be6888e60486bd96677804602bc92d3786765fd61fa89854edafc7846ff6f1fd"
+    "url": "https://jaredforrest.github.io/desk-toys/wapping-trains/firmware-5-553d899a.bin",
+    "size": 1610080,
+    "sha256": "553d899acc9ed418a535a13647c04281488e94b9513ad5b928f127cb71663946"
   }
 }
